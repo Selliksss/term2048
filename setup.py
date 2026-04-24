@@ -18,6 +18,7 @@ else:
     raise RuntimeError("Unable to find version string in %s." % VERSIONFILE)
 
 setup(
+    python_requires=">=3.9",
     name='term2048',
     version=verstr,
     author='Baptiste Fontaine',
